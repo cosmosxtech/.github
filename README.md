@@ -1,0 +1,2 @@
+# .github
+CosmosX organization profile
